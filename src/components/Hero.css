@@ -136,6 +136,25 @@
   justify-content: center;
 }
 
+.hero-photo {
+  width: 350px;
+  height: 450px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 20px;
+  border: 2px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5),
+              0 0 40px rgba(212, 175, 55, 0.1);
+  transition: all 0.3s ease;
+}
+
+.hero-photo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.6),
+              0 0 50px rgba(212, 175, 55, 0.2);
+  border-color: rgba(212, 175, 55, 0.5);
+}
+
 .image-placeholder {
   width: 300px;
   height: 400px;

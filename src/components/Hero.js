@@ -60,10 +60,7 @@ const Hero = () => {
           
           <div className="hero-image fade-in">
             <div className="image-container">
-              <div className="image-placeholder">
-                <div className="makeup-brushes"></div>
-                <div className="beauty-elements"></div>
-              </div>
+              <img src="/images/hero.jpg" alt="Makeup Artist" className="hero-photo" />
             </div>
           </div>
         </div>
