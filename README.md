@@ -1,4 +1,4 @@
-# Bella Rose - Makeup Artist Portfolio
+# sanika - Makeup Artist Portfolio
 
 A premium, responsive portfolio website for a professional makeup artist built with React. Features elegant design, smooth animations, and comprehensive booking functionality.
 
