@@ -1,0 +1,26 @@
+EASY SETUP GUIDE - How to View Your Makeup Artist Website
+========================================================
+
+OPTION 1: Using Node.js (Recommended)
+-------------------------------------
+1. Download and install Node.js from https://nodejs.org/
+2. Open Command Prompt or PowerShell
+3. Navigate to the makeup-portfolio folder:
+   cd makeup-portfolio
+4. Install dependencies:
+   npm install
+5. Start the website:
+   npm start
+6. Your browser should automatically open to http://localhost:3000
+
+OPTION 2: Simple HTML Version (If Node.js doesn't work)
+------------------------------------------------------
+I can create a simple HTML version that opens directly in your browser
+without needing to install anything.
+
+TROUBLESHOOTING:
+- If you get permission errors, try running PowerShell as Administrator
+- If Node.js isn't recognized, restart your computer after installing it
+- Make sure you're in the correct folder (makeup-portfolio)
+
+Let me know if you need the simple HTML version instead!
