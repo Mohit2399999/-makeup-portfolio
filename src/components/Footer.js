@@ -63,13 +63,15 @@ const Footer = () => {
           <div className="footer-section">
             <h4>Get In Touch</h4>
             <div className="footer-contact">
-              <div className="contact-info">
+              <div className="footer-contact-item">
                 <FaPhone />
-                <span>+917028528264</span>
+                <span>+917058818550</span>
               </div>
-              <div className="contact-info">
+              <div className="footer-contact-item">
                 <FaEnvelope />
-                <span>hello@sanika.com</span>
+                <a href="mailto:mohitsuryawanshi2322@gmail.com" style={{ color: 'inherit', textDecoration: 'none' }}>
+                  <span>mohitsuryawanshi2322@gmail.com</span>
+                </a>
               </div>
             </div>
             <div className="footer-cta">

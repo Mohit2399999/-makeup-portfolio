@@ -27,8 +27,7 @@ const Hero = () => {
         <div className="hero-content">
           <div className="hero-text">
             <h1 className="hero-title fade-in-up">
-              Transform Your Beauty
-              <span className="gradient-text"> With Art</span>
+              <span className="gradient-text">Transform Your Beauty With Art</span>
             </h1>
             
             <p className="hero-subtitle fade-in-up">
@@ -52,7 +51,7 @@ const Hero = () => {
               <a href="#" className="social-link">
                 <FaFacebookF />
               </a>
-              <a href="https://wa.me/917028528264" target="_blank" rel="noopener noreferrer" className="social-link">
+              <a href="https://wa.me/917058818550" target="_blank" rel="noopener noreferrer" className="social-link">
                 <FaWhatsapp />
               </a>
             </div>

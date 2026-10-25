@@ -26,10 +26,29 @@ const Contact = () => {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Simulate form submission
+    // Format WhatsApp booking details
+    const formattedDate = formData.date || 'To be decided';
+    const message = 
+`✨ *NEW MAKEUP BOOKING REQUEST* ✨
+
+👤 *Client Name:* ${formData.name}
+📞 *Phone:* ${formData.phone || 'Not provided'}
+📧 *Email:* ${formData.email || 'Not provided'}
+💄 *Service:* ${formData.service || 'Consultation'}
+📅 *Preferred Date:* ${formattedDate}
+📝 *Notes:* ${formData.message || 'None'}
+
+Please confirm my booking slot. Thank you!`;
+
+    const whatsappUrl = `https://wa.me/917058818550?text=${encodeURIComponent(message)}`;
+
     setTimeout(() => {
       setIsSubmitting(false);
-      setSubmitMessage('Thank you! Your booking request has been received. I\'ll contact you within 24 hours.');
+      setSubmitMessage('Thank you! Opening WhatsApp with your booking details...');
+      
+      // Open WhatsApp
+      window.open(whatsappUrl, '_blank');
+      
       setFormData({
         name: '',
         email: '',
@@ -39,23 +58,23 @@ const Contact = () => {
         message: ''
       });
       
-      // Clear message after 5 seconds
-      setTimeout(() => setSubmitMessage(''), 5000);
-    }, 2000);
+      // Clear message after 6 seconds
+      setTimeout(() => setSubmitMessage(''), 6000);
+    }, 600);
   };
 
   const contactInfo = [
     {
       icon: <FaPhone />,
       title: 'Phone',
-      content: '+917028528264',
-      link: 'tel:+917028528264'
+      content: '+917058818550',
+      link: 'tel:+917058818550'
     },
     {
       icon: <FaEnvelope />,
       title: 'Email',
-      content: 'hello@sanika.com',
-      link: 'mailto:hello@sanika.com'
+      content: 'mohitsuryawanshi2322@gmail.com',
+      link: 'mailto:mohitsuryawanshi2322@gmail.com'
     },
     {
       icon: <FaMapMarkerAlt />,
@@ -112,7 +131,7 @@ const Contact = () => {
                 <a href="#" className="social-icon">
                   <FaFacebookF />
                 </a>
-                <a href="https://wa.me/917028528264" target="_blank" rel="noopener noreferrer" className="social-icon">
+                <a href="https://wa.me/917058818550" target="_blank" rel="noopener noreferrer" className="social-icon">
                   <FaWhatsapp />
                 </a>
               </div>
@@ -217,8 +236,16 @@ const Contact = () => {
                 type="submit" 
                 className="btn btn-primary submit-btn"
                 disabled={isSubmitting}
+                style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.6rem' }}
               >
-                {isSubmitting ? <span className="loading"></span> : 'Send Booking Request'}
+                {isSubmitting ? (
+                  <span className="loading"></span>
+                ) : (
+                  <>
+                    <FaWhatsapp style={{ fontSize: '1.25rem' }} />
+                    <span>Send Booking via WhatsApp</span>
+                  </>
+                )}
               </button>
             </form>
           </div>

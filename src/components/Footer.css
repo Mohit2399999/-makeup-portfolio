@@ -22,10 +22,9 @@
 .footer-logo h3 {
   font-size: 2rem;
   margin-bottom: 0.5rem;
-  background: linear-gradient(135deg, #ffffff 0%, #d4af37 50%, #ffd700 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #d4af37;
+  -webkit-text-fill-color: #d4af37;
+  background: none;
 }
 
 .footer-logo .tagline {
@@ -94,7 +93,7 @@
   margin-bottom: 2rem;
 }
 
-.contact-info {
+.footer-contact-item {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -103,7 +102,7 @@
   font-size: 0.95rem;
 }
 
-.contact-info svg {
+.footer-contact-item svg {
   color: #d4af37;
   font-size: 1rem;
 }
@@ -177,7 +176,7 @@
     margin: 0;
   }
 
-  .contact-info {
+  .footer-contact-item {
     justify-content: center;
   }
 }

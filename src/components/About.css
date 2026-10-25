@@ -121,10 +121,9 @@
 .about-text h2 {
   font-size: 2.5rem;
   margin-bottom: 1.5rem;
-  background: linear-gradient(135deg, #ffffff 0%, #d4af37 50%, #ffd700 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #d4af37;
+  -webkit-text-fill-color: #d4af37;
+  background: none;
 }
 
 .lead {
@@ -221,10 +220,9 @@
 .stat-number {
   font-size: 2.5rem;
   font-weight: 600;
-  background: linear-gradient(135deg, #ffffff 0%, #d4af37 50%, #ffd700 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #d4af37;
+  -webkit-text-fill-color: #d4af37;
+  background: none;
   margin-bottom: 0.5rem;
   font-family: 'Playfair Display', serif;
 }

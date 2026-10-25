@@ -1,3 +1,7 @@
+:root {
+  color-scheme: dark;
+}
+
 /* Reset and Base Styles */
 * {
   margin: 0;
